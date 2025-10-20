@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>diem</RootNamespace>
+    <AssemblyName>diem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.barcodes, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.barcodes.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.bouncy-castle-connector, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.bouncy-castle-connector.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.commons, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.commons.9.1.0\lib\net461\itext.commons.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.forms, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.forms.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.io, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.io.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.kernel, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.kernel.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.layout, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.layout.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.pdfa, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.pdfa.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.pdfua, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.pdfua.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.sign, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.sign.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.styledxmlparser, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.styledxmlparser.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.svg, Version=9.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.9.1.0\lib\net461\itext.svg.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.5.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.5.0.0\lib\net461\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.5.0.0\lib\net461\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.5.0.0\lib\net461\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.5.0.0\lib\net461\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.5.0.0\lib\net461\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.5.0.0\lib\net461\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.5.0.0\lib\net46\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="giang\bangdiemchitiet.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\bangdiemchitiet.Designer.cs">
+      <DependentUpon>bangdiemchitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\bangdiemtonghop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\bangdiemtonghop.Designer.cs">
+      <DependentUpon>bangdiemtonghop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\diemquatrinh.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\diemquatrinh.Designer.cs">
+      <DependentUpon>diemquatrinh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\diemthi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\diemthi.Designer.cs">
+      <DependentUpon>diemthi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\diemthilai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\diemthilai.Designer.cs">
+      <DependentUpon>diemthilai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\doimatkhau.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\doimatkhau.Designer.cs">
+      <DependentUpon>doimatkhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\hocbong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\hocbong.Designer.cs">
+      <DependentUpon>hocbong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\hoso.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\hoso.Designer.cs">
+      <DependentUpon>hoso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giang\thongke.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\thongke.Designer.cs">
+      <DependentUpon>thongke.cs</DependentUpon>
+    </Compile>
+    <Compile Include="hai\giangvien.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="hai\giangvien.Designer.cs">
+      <DependentUpon>giangvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="hai\khoa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="hai\khoa.Designer.cs">
+      <DependentUpon>khoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="hai\nganh.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="hai\nganh.Designer.cs">
+      <DependentUpon>nganh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="phiennguoidung.cs" />
+    <Compile Include="quang\ModernComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="quang\khoahoc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="quang\khoahoc.Designer.cs">
+      <DependentUpon>khoahoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="quang\monhoc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="quang\monhoc.Designer.cs">
+      <DependentUpon>monhoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="quang\theloai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="quang\theloai.Designer.cs">
+      <DependentUpon>theloai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="quang\tinchi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="quang\tinchi.Designer.cs">
+      <DependentUpon>tinchi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="quang\thongkemonhoc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="quang\thongkemonhoc.Designer.cs">
+      <DependentUpon>thongkemonhoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="quanlydiem.cs" />
+    <Compile Include="thong\hocky.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="thong\hocky.Designer.cs">
+      <DependentUpon>hocky.cs</DependentUpon>
+    </Compile>
+    <Compile Include="thong\phancong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="thong\phancong.Designer.cs">
+      <DependentUpon>phancong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="thong\phonghoc.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="thong\phonghoc.Designer.cs">
+      <DependentUpon>phonghoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="trangchu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="trangchu.Designer.cs">
+      <DependentUpon>trangchu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dangnhap.Designer.cs">
+      <DependentUpon>dangnhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="giang\taikhoan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="giang\taikhoan.Designer.cs">
+      <DependentUpon>taikhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="vu\hedaotao.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="vu\hedaotao.Designer.cs">
+      <DependentUpon>hedaotao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="vu\lop.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="vu\lop.Designer.cs">
+      <DependentUpon>lop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="vu\sinhvien.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="vu\sinhvien.Designer.cs">
+      <DependentUpon>sinhvien.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="dangnhap.resx">
+      <DependentUpon>dangnhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\bangdiemchitiet.resx">
+      <DependentUpon>bangdiemchitiet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\bangdiemtonghop.resx">
+      <DependentUpon>bangdiemtonghop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\diemquatrinh.resx">
+      <DependentUpon>diemquatrinh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\diemthi.resx">
+      <DependentUpon>diemthi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\diemthilai.resx">
+      <DependentUpon>diemthilai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\doimatkhau.resx">
+      <DependentUpon>doimatkhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\hocbong.resx">
+      <DependentUpon>hocbong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\hoso.resx">
+      <DependentUpon>hoso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giang\thongke.resx">
+      <DependentUpon>thongke.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="hai\giangvien.resx">
+      <DependentUpon>giangvien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="hai\khoa.resx">
+      <DependentUpon>khoa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="hai\nganh.resx">
+      <DependentUpon>nganh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="quang\khoahoc.resx">
+      <DependentUpon>khoahoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="quang\monhoc.resx">
+      <DependentUpon>monhoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="quang\theloai.resx">
+      <DependentUpon>theloai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="quang\thongkemonhoc.resx">
+      <DependentUpon>thongkemonhoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="quang\tinchi.resx">
+      <DependentUpon>tinchi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thong\hocky.resx">
+      <DependentUpon>hocky.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thong\phancong.resx">
+      <DependentUpon>phancong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="thong\phonghoc.resx">
+      <DependentUpon>phonghoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="trangchu.resx">
+      <DependentUpon>trangchu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="giang\taikhoan.resx">
+      <DependentUpon>taikhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="vu\hedaotao.resx">
+      <DependentUpon>hedaotao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="vu\lop.resx">
+      <DependentUpon>lop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="vu\sinhvien.resx">
+      <DependentUpon>sinhvien.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-badge-24.png" />
+    <None Include="Resources\icons8-exit-24.png" />
+    <None Include="Resources\icons8-microsoft-excel-24.png" />
+    <None Include="Resources\icons8-export-excel-24.png" />
+    <None Include="Resources\icons8-search-24.png" />
+    <None Include="Resources\icons8-update-24.png" />
+    <None Include="Resources\icons8-white-circle-24.png" />
+    <None Include="Resources\icons8-add-24.png" />
+    <None Include="Resources\icons8-delete-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-account-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-analytics-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-assignment-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-badge-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-bell-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-book-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-branch-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-calendar-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-category-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-chalkboard-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-circle-chart-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-class-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-credit-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delete-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-dialog-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-exit-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-export-excel-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-export-pdf-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-graduate-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-home-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-man-teacher-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-microsoft-excel-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-password-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pdf-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pen-24 %282%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pen-24 %283%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pen-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-scales-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-search-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-student-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-transaction-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-update-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-verified-account-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-white-circle-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trangchu1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quan-tri-doanh-nghiep.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-artificial-intelligence-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-machine-learning-24.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

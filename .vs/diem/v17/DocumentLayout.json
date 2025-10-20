@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hoccode\\Learn_C#\\diem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|d:\\hoccode\\learn_c#\\diem\\diem\\quang\\thongkemonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\quang\\thongkemonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|D:\\hoccode\\Learn_C#\\diem\\diem\\quang\\thongkemonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\quang\\thongkemonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\giang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|d:\\hoccode\\learn_c#\\diem\\diem\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|D:\\hoccode\\Learn_C#\\diem\\diem\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6DBB0AD-D4DF-469B-9EBC-C4ED30EE6B5D}|diem\\diem.csproj|solutionrelative:diem\\giang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "trangchu.cs [Design]",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\trangchu.cs",
+              "RelativeDocumentMoniker": "diem\\trangchu.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\trangchu.cs [Design]",
+              "RelativeToolTip": "diem\\trangchu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:52:54.779Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "trangchu.cs",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\trangchu.cs",
+              "RelativeDocumentMoniker": "diem\\trangchu.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\trangchu.cs",
+              "RelativeToolTip": "diem\\trangchu.cs",
+              "ViewState": "AgIAAJQBAAAAAAAAAAAuwJABAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:50:31.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "thongkemonhoc.cs",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\quang\\thongkemonhoc.cs",
+              "RelativeDocumentMoniker": "diem\\quang\\thongkemonhoc.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\quang\\thongkemonhoc.cs",
+              "RelativeToolTip": "diem\\quang\\thongkemonhoc.cs",
+              "ViewState": "AgIAAO4BAAAAAAAAAAAAAAICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:37:44.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "thongkemonhoc.cs [Design]",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\quang\\thongkemonhoc.cs",
+              "RelativeDocumentMoniker": "diem\\quang\\thongkemonhoc.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\quang\\thongkemonhoc.cs [Design]",
+              "RelativeToolTip": "diem\\quang\\thongkemonhoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:36:14.206Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "thongke.cs [Design]",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs",
+              "RelativeDocumentMoniker": "diem\\giang\\thongke.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs [Design]",
+              "RelativeToolTip": "diem\\giang\\thongke.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:35:43.737Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "thongke.cs",
+              "DocumentMoniker": "D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs",
+              "RelativeDocumentMoniker": "diem\\giang\\thongke.cs",
+              "ToolTip": "D:\\hoccode\\Learn_C#\\diem\\diem\\giang\\thongke.cs",
+              "RelativeToolTip": "diem\\giang\\thongke.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAuwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:37:01.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
